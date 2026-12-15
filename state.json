@@ -9,7 +9,14 @@
    "entry_date": "2026-11-18"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "symbol": "PNB",
+   "side": "SELL",
+   "signal_date": "2026-12-15",
+   "reason": "strategy no longer trusted"
+  }
+ ],
  "trades": [
   {
    "date": "2026-11-18",
@@ -107,6 +114,11 @@
    "date": "2026-12-10",
    "equity": 9998.91,
    "nifty": 25921.80078125
+  },
+  {
+   "date": "2026-12-15",
+   "equity": 9902.27,
+   "nifty": 25942.94921875
   }
  ],
  "strategies": {
@@ -117,25 +129,25 @@
     55
    ],
    "passed": false,
-   "reason": "profitable in only 1/3 windows",
+   "reason": "unseen Sharpe 0.36 < 0.5; profitable in only 1/3 windows",
    "oos": {
-    "ret": 0.5067294112809242,
-    "sharpe": 0.5990525080312418,
-    "dd": -0.40543924507440743,
+    "ret": 0.20942733108124423,
+    "sharpe": 0.3613570086737573,
+    "dd": -0.4101980762424847,
     "signals": 11
    },
    "buy_hold": {
-    "ret": 0.16949684021900358,
-    "sharpe": 0.3303818939442556,
-    "dd": -0.5997638400554567
+    "ret": -0.1371501143584135,
+    "sharpe": 0.07480491752975581,
+    "dd": -0.6028335230023101
    },
    "folds": [
-    1.032,
-    -0.106,
-    -0.171
+    0.644,
+    -0.161,
+    -0.123
    ],
    "tested": 632,
-   "optimized_on": "2026-11-17"
+   "optimized_on": "2026-12-15"
   },
   "YESBANK": {
    "kind": "RSI",
@@ -145,25 +157,25 @@
     55
    ],
    "passed": false,
-   "reason": "unseen Sharpe -0.44 < 0.5; profitable in only 0/3 windows",
+   "reason": "unseen Sharpe -0.63 < 0.5; profitable in only 0/3 windows",
    "oos": {
-    "ret": -0.23434217530052004,
-    "sharpe": -0.4384449272408518,
-    "dd": -0.38123447789834297,
-    "signals": 15
+    "ret": -0.2958734172929798,
+    "sharpe": -0.6324929357126656,
+    "dd": -0.37538208878334955,
+    "signals": 14
    },
    "buy_hold": {
-    "ret": 0.09174311712555405,
-    "sharpe": 0.26468063055556423,
-    "dd": -0.5175159298540329
+    "ret": -0.08527920000573253,
+    "sharpe": 0.10422350352550705,
+    "dd": -0.5175159298540343
    },
    "folds": [
-    -0.054,
-    -0.053,
+    -0.156,
+    -0.023,
     -0.145
    ],
    "tested": 632,
-   "optimized_on": "2026-11-17"
+   "optimized_on": "2026-12-15"
   },
   "IDEA": {
    "kind": "MA",
@@ -172,25 +184,25 @@
     95
    ],
    "passed": false,
-   "reason": "unseen Sharpe 0.10 < 0.5",
+   "reason": "unseen Sharpe 0.04 < 0.5; profitable in only 0/3 windows",
    "oos": {
-    "ret": -0.12167113449700084,
-    "sharpe": 0.1031875288268008,
-    "dd": -0.5641821235803153,
+    "ret": -0.16614160109906595,
+    "sharpe": 0.04102941684046487,
+    "dd": -0.47666971770210886,
     "signals": 11
    },
    "buy_hold": {
-    "ret": 0.12328770821780832,
-    "sharpe": 0.34221830232858397,
-    "dd": -0.6679265689332465
+    "ret": -0.1696751131222951,
+    "sharpe": 0.15342618571581207,
+    "dd": -0.6679265689332461
    },
    "folds": [
-    0.036,
-    -0.171,
-    0.023
+    -0.017,
+    -0.058,
+    -0.1
    ],
    "tested": 632,
-   "optimized_on": "2026-11-17"
+   "optimized_on": "2026-12-15"
   },
   "NHPC": {
    "kind": "RSI",
@@ -202,23 +214,23 @@
    "passed": false,
    "reason": "unseen Sharpe 0.16 < 0.5",
    "oos": {
-    "ret": 0.037013884870642055,
-    "sharpe": 0.15959191347072715,
-    "dd": -0.22560252906157574,
+    "ret": 0.03701378942388178,
+    "sharpe": 0.15959176416569867,
+    "dd": -0.22560253851345724,
     "signals": 14
    },
    "buy_hold": {
-    "ret": 0.5823612355321155,
-    "sharpe": 0.6240540035598083,
-    "dd": -0.3701490195088998
+    "ret": 0.5066247344244281,
+    "sharpe": 0.5749879435043602,
+    "dd": -0.3701490195088992
    },
    "folds": [
-    -0.148,
-    0.07,
-    0.138
+    -0.175,
+    0.034,
+    0.215
    ],
    "tested": 632,
-   "optimized_on": "2026-11-17"
+   "optimized_on": "2026-12-15"
   },
   "IRFC": {
    "kind": "MA",
@@ -227,25 +239,25 @@
     195
    ],
    "passed": false,
-   "reason": "unseen Sharpe 0.46 < 0.5; profitable in only 1/3 windows",
+   "reason": "unseen Sharpe 0.45 < 0.5; profitable in only 1/3 windows",
    "oos": {
-    "ret": 0.34925973755158823,
-    "sharpe": 0.4570137460623295,
-    "dd": -0.5567683183064998,
-    "signals": 13
+    "ret": 0.3394193748862475,
+    "sharpe": 0.44909646106138135,
+    "dd": -0.5265860879053048,
+    "signals": 20
    },
    "buy_hold": {
-    "ret": 0.21600125089924815,
-    "sharpe": 0.36012001344603445,
-    "dd": -0.6462633172977088
+    "ret": 0.06727140897306838,
+    "sharpe": 0.25640950193974543,
+    "dd": -0.6462633172977077
    },
    "folds": [
-    1.076,
-    -0.269,
+    0.929,
+    -0.22,
     -0.11
    ],
    "tested": 632,
-   "optimized_on": "2026-11-17"
+   "optimized_on": "2026-12-15"
   },
   "PNB": {
    "kind": "MA",
@@ -253,26 +265,26 @@
     48,
     80
    ],
-   "passed": true,
-   "reason": "passed all checks",
+   "passed": false,
+   "reason": "unseen Sharpe 0.42 < 0.5",
    "oos": {
-    "ret": 0.3375343336368226,
-    "sharpe": 0.6052958494358219,
-    "dd": -0.23536199738055363,
-    "signals": 10
+    "ret": 0.2079078725191048,
+    "sharpe": 0.4152190683699202,
+    "dd": -0.2353619973805544,
+    "signals": 8
    },
    "buy_hold": {
-    "ret": 1.3074054961664667,
-    "sharpe": 1.0447419200443382,
+    "ret": 0.9923607871755253,
+    "sharpe": 0.8866101966931736,
     "dd": -0.3766291409971716
    },
    "folds": [
-    0.037,
-    0.139,
-    0.133
+    -0.032,
+    0.133,
+    0.101
    ],
    "tested": 632,
-   "optimized_on": "2026-11-17"
+   "optimized_on": "2026-12-15"
   },
   "IOB": {
    "kind": "MA",
@@ -281,25 +293,25 @@
     195
    ],
    "passed": false,
-   "reason": "unseen Sharpe 0.42 < 0.5; profitable in only 1/3 windows; too few trades to judge",
+   "reason": "unseen Sharpe 0.34 < 0.5; profitable in only 1/3 windows; too few trades to judge",
    "oos": {
-    "ret": 0.2717545570743052,
-    "sharpe": 0.4158975979034293,
-    "dd": -0.40683386276516964,
+    "ret": 0.18410230398639582,
+    "sharpe": 0.3372388394949344,
+    "dd": -0.4068338627651694,
     "signals": 3
    },
    "buy_hold": {
-    "ret": -0.14751012717368628,
-    "sharpe": 0.06934354931146983,
-    "dd": -0.6399246734997565
+    "ret": -0.2383459090863025,
+    "sharpe": -0.02598109383225737,
+    "dd": -0.6399246734997557
    },
    "folds": [
-    0.483,
-    0.0,
-    -0.143
+    0.381,
+    -0.038,
+    -0.109
    ],
    "tested": 632,
-   "optimized_on": "2026-11-17"
+   "optimized_on": "2026-12-15"
   },
   "UCOBANK": {
    "kind": "MA",
@@ -308,25 +320,25 @@
     200
    ],
    "passed": false,
-   "reason": "unseen Sharpe 0.33 < 0.5; profitable in only 1/3 windows; too few trades to judge",
+   "reason": "unseen Sharpe 0.26 < 0.5; profitable in only 1/3 windows; too few trades to judge",
    "oos": {
-    "ret": 0.1699895881950071,
-    "sharpe": 0.32644946951360937,
-    "dd": -0.3884923610005043,
-    "signals": 4
+    "ret": 0.10429170881790806,
+    "sharpe": 0.2554598252312013,
+    "dd": -0.3800467722693569,
+    "signals": 2
    },
    "buy_hold": {
-    "ret": -0.27932764130261645,
-    "sharpe": -0.08363156978899722,
-    "dd": -0.6725357485244342
+    "ret": -0.35737684428179284,
+    "sharpe": -0.18451557181577546,
+    "dd": -0.6725357107009607
    },
    "folds": [
-    0.35,
-    -0.037,
-    -0.1
+    0.257,
+    -0.121,
+    0.0
    ],
    "tested": 632,
-   "optimized_on": "2026-11-17"
+   "optimized_on": "2026-12-15"
   },
   "SOUTHBANK": {
    "kind": "MA",
@@ -337,23 +349,23 @@
    "passed": false,
    "reason": "no better than just holding",
    "oos": {
-    "ret": 1.2789030342600523,
-    "sharpe": 0.9439016489137153,
-    "dd": -0.43821920715320084,
+    "ret": 1.044152859509004,
+    "sharpe": 0.8404790382359804,
+    "dd": -0.43821912061294066,
     "signals": 6
    },
    "buy_hold": {
-    "ret": 1.6031012489769312,
-    "sharpe": 1.0148912457635237,
-    "dd": -0.4135490109444979
+    "ret": 1.3349550033461677,
+    "sharpe": 0.919216447082902,
+    "dd": -0.4135490109444977
    },
    "folds": [
-    0.038,
-    0.37,
-    0.603
+    0.012,
+    0.423,
+    0.419
    ],
    "tested": 632,
-   "optimized_on": "2026-11-17"
+   "optimized_on": "2026-12-15"
   },
   "BANKINDIA": {
    "kind": "BRK",
@@ -362,25 +374,25 @@
     5
    ],
    "passed": false,
-   "reason": "unseen Sharpe -0.74 < 0.5; profitable in only 0/3 windows",
+   "reason": "unseen Sharpe -0.48 < 0.5; profitable in only 1/3 windows",
    "oos": {
-    "ret": -0.3001871697694719,
-    "sharpe": -0.7394807624404861,
-    "dd": -0.36911613192928605,
+    "ret": -0.23208644571585824,
+    "sharpe": -0.4826665662051881,
+    "dd": -0.3691162824245088,
     "signals": 19
    },
    "buy_hold": {
-    "ret": 0.919956136619861,
-    "sharpe": 0.7993730454602473,
-    "dd": -0.40631275523233024
+    "ret": 0.8192750159244848,
+    "sharpe": 0.748524303176275,
+    "dd": -0.40631270158391486
    },
    "folds": [
     -0.152,
-    -0.059,
-    -0.124
+    -0.104,
+    0.01
    ],
    "tested": 632,
-   "optimized_on": "2026-11-17"
+   "optimized_on": "2026-12-15"
   },
   "SAIL": {
    "kind": "MA",
@@ -389,25 +401,25 @@
     170
    ],
    "passed": false,
-   "reason": "unseen Sharpe 0.05 < 0.5; no better than just holding",
+   "reason": "unseen Sharpe 0.01 < 0.5; profitable in only 1/3 windows; no better than just holding",
    "oos": {
-    "ret": -0.06629750591996264,
-    "sharpe": 0.05331266846403643,
-    "dd": -0.48318458637689343,
-    "signals": 17
+    "ret": -0.1387599007899316,
+    "sharpe": 0.014914810424824352,
+    "dd": -0.5642688867852594,
+    "signals": 24
    },
    "buy_hold": {
-    "ret": 1.1413972294138013,
-    "sharpe": 0.8293395626295272,
-    "dd": -0.4218672164782802
+    "ret": 0.7882736170633282,
+    "sharpe": 0.6808961435655431,
+    "dd": -0.4218672164782805
    },
    "folds": [
-    0.053,
-    -0.214,
-    0.128
+    -0.021,
+    -0.277,
+    0.217
    ],
    "tested": 632,
-   "optimized_on": "2026-11-17"
+   "optimized_on": "2026-12-15"
   },
   "NMDC": {
    "kind": "MA",
@@ -416,25 +428,25 @@
     50
    ],
    "passed": false,
-   "reason": "unseen Sharpe 0.16 < 0.5; profitable in only 1/3 windows; no better than just holding",
+   "reason": "unseen Sharpe 0.01 < 0.5; profitable in only 1/3 windows; no better than just holding",
    "oos": {
-    "ret": 0.015048370215769102,
-    "sharpe": 0.15639141201773593,
-    "dd": -0.3831866851724116,
+    "ret": -0.0999169105579224,
+    "sharpe": 0.006794931776991468,
+    "dd": -0.38592230116486137,
     "signals": 17
    },
    "buy_hold": {
-    "ret": 0.5554217981560885,
-    "sharpe": 0.6092617093930554,
-    "dd": -0.35775756050366936
+    "ret": 0.33461975113207343,
+    "sharpe": 0.4567948526042887,
+    "dd": -0.357757617967459
    },
    "folds": [
-    0.243,
-    -0.054,
-    -0.137
+    0.116,
+    -0.072,
+    -0.131
    ],
    "tested": 632,
-   "optimized_on": "2026-11-17"
+   "optimized_on": "2026-12-15"
   },
   "TATASTEEL": {
    "kind": "MA",
@@ -443,25 +455,25 @@
     90
    ],
    "passed": false,
-   "reason": "unseen Sharpe 0.15 < 0.5; profitable in only 1/3 windows; no better than just holding",
+   "reason": "unseen Sharpe 0.16 < 0.5; profitable in only 1/3 windows; no better than just holding",
    "oos": {
-    "ret": 0.02432840856992602,
-    "sharpe": 0.15018075993412427,
-    "dd": -0.3320556632161712,
-    "signals": 14
+    "ret": 0.030099423487769172,
+    "sharpe": 0.15834220541650235,
+    "dd": -0.32829254145057163,
+    "signals": 15
    },
    "buy_hold": {
-    "ret": 0.6115190410969196,
-    "sharpe": 0.7093818378068234,
-    "dd": -0.3168278502571301
+    "ret": 0.3594094571486599,
+    "sharpe": 0.5028918039983173,
+    "dd": -0.3168278059738965
    },
    "folds": [
     0.131,
-    -0.012,
-    -0.083
+    -0.085,
+    -0.004
    ],
    "tested": 632,
-   "optimized_on": "2026-11-17"
+   "optimized_on": "2026-12-15"
   },
   "ITC": {
    "kind": "MA",
@@ -470,25 +482,25 @@
     200
    ],
    "passed": false,
-   "reason": "unseen Sharpe -0.56 < 0.5; profitable in only 1/3 windows",
+   "reason": "unseen Sharpe -0.35 < 0.5; profitable in only 0/3 windows",
    "oos": {
-    "ret": -0.17506534313341837,
-    "sharpe": -0.5615840134426604,
-    "dd": -0.28378875292879624,
-    "signals": 15
+    "ret": -0.11434778804841317,
+    "sharpe": -0.3537775636003651,
+    "dd": -0.19043307956259214,
+    "signals": 10
    },
    "buy_hold": {
-    "ret": -0.21610337837578542,
-    "sharpe": -0.31974672059953385,
-    "dd": -0.4503709179343187
+    "ret": -0.20284552726262728,
+    "sharpe": -0.2862708360665597,
+    "dd": -0.4503708817809049
    },
    "folds": [
-    0.006,
-    -0.107,
-    -0.081
+    -0.022,
+    -0.079,
+    -0.018
    ],
    "tested": 632,
-   "optimized_on": "2026-11-17"
+   "optimized_on": "2026-12-15"
   },
   "SBIN": {
    "kind": "RSI",
@@ -498,27 +510,27 @@
     75
    ],
    "passed": false,
-   "reason": "unseen Sharpe 0.47 < 0.5",
+   "reason": "unseen Sharpe 0.44 < 0.5",
    "oos": {
-    "ret": 0.16859253746330394,
-    "sharpe": 0.471176800393808,
-    "dd": -0.1485014128762766,
+    "ret": 0.15079824512156748,
+    "sharpe": 0.4402263355774848,
+    "dd": -0.14850141287627605,
     "signals": 7
    },
    "buy_hold": {
-    "ret": 1.1169181875947802,
-    "sharpe": 1.146182570372186,
-    "dd": -0.23944127527663994
+    "ret": 1.1081896538366802,
+    "sharpe": 1.1362514936143948,
+    "dd": -0.2394412752766394
    },
    "folds": [
-    0.174,
+    0.156,
     -0.041,
     0.038
    ],
    "tested": 632,
-   "optimized_on": "2026-11-17"
+   "optimized_on": "2026-12-15"
   }
  },
- "last_data_date": "2026-12-10",
+ "last_data_date": "2026-12-15",
  "nifty_start": 25387.400390625
 }
