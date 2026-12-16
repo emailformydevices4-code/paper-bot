@@ -1,22 +1,8 @@
 {
  "start_capital": 10000.0,
- "cash": 7580.027757634089,
- "positions": {
-  "PNB": {
-   "qty": 16,
-   "avg_price": 150.70074999999997,
-   "buy_fees": 8.760242365912,
-   "entry_date": "2026-11-18"
-  }
- },
- "pending": [
-  {
-   "symbol": "PNB",
-   "side": "SELL",
-   "signal_date": "2026-12-15",
-   "reason": "strategy no longer trusted"
-  }
- ],
+ "cash": 9859.86954611095,
+ "positions": {},
+ "pending": [],
  "trades": [
   {
    "date": "2026-11-18",
@@ -27,6 +13,16 @@
    "fees": 8.76,
    "pnl": null,
    "reason": "entry signal"
+  },
+  {
+   "date": "2026-12-16",
+   "symbol": "PNB",
+   "side": "SELL",
+   "qty": 16,
+   "price": 143.97,
+   "fees": 23.63,
+   "pnl": -140.13,
+   "reason": "strategy no longer trusted"
   }
  ],
  "equity_curve": [
